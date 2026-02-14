@@ -1,0 +1,242 @@
+html {
+scroll-behavior: smooth;
+}
+
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif;
+background: #fdf6f0;
+color: #5e4b44;
+overflow-x: hidden;
+}
+
+/* PAGE REVEAL */
+.page-loader {
+position: fixed;
+inset: 0;
+background: #fdf6f0;
+z-index: 9999;
+animation: reveal 1.5s forwards;
+}
+
+@keyframes reveal {
+to {
+opacity: 0;
+visibility: hidden;
+}
+}
+
+/* HERO PARALLAX */
+.hero {
+height: 100vh;
+background: url("images/hero.jpg") center/cover fixed no-repeat;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+}
+
+/* GLASS EFFECT */
+.glass {
+background: rgba(255, 255, 255, 0.2);
+backdrop-filter: blur(15px);
+border-radius: 20px;
+padding: 40px;
+box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+}
+
+.hero h1 {
+font-family: 'Playfair Display', serif;
+font-size: 3rem;
+}
+
+.hero button {
+padding: 12px 28px;
+border: none;
+border-radius: 30px;
+background: #e8b4b8;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.hero button:hover {
+transform: scale(1.08);
+}
+
+/* POSTCARD */
+.postcard-section {
+padding: 100px 20px;
+display: flex;
+justify-content: center;
+}
+
+.postcard {
+width: 320px;
+height: 420px;
+perspective: 1000px;
+}
+
+.card-inner {
+width: 100%;
+height: 100%;
+transition: transform 0.8s;
+transform-style: preserve-3d;
+position: relative;
+cursor: pointer;
+}
+
+.card-inner.flip {
+transform: rotateY(180deg);
+}
+.card-front img {
+    width: 100%;
+    height: 250px;          /* Adjust height here */
+    object-fit: cover;      /* Prevent stretching */
+    border-radius: 15px;
+    display: block;
+}
+
+
+.card-front,
+.card-back {
+position: absolute;
+width: 100%;
+height: 100%;
+background: #fffaf7;
+border-radius: 20px;
+backface-visibility: hidden;
+padding: 20px;
+box-sizing: border-box;
+box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.card-back {
+transform: rotateY(180deg);
+font-family: 'Sacramento', cursive;
+font-size: 20px;
+}
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+    padding: 60px 20px;
+}
+
+
+/* MEMORY */
+.memory-section {
+padding: 80px 20px;
+text-align: center;
+}
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 70px;
+    padding: 60px 20px;
+}
+
+.polaroid {
+    width: 260px;              /* Smaller size */
+    background: #ffffff;
+    padding: 12px 12px 25px 12px;
+    border-radius: 10px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+    transition: all 0.6s ease;
+    opacity: 0;
+    transform: translateY(60px);
+}
+
+.polaroid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Small handwritten message */
+.message {
+    margin-top: 14px;
+    font-family: 'Sacramento', cursive;
+    font-size: 18px;
+    text-align: center;
+    color: #5e4b44;
+}
+
+/* When visible */
+.polaroid.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Caption Style */
+.caption {
+    margin-top: 10px;
+    font-family: 'Sacramento', cursive;
+    font-size: 18px;
+    color: #5e4b44;
+}
+
+
+/* POPUP */
+.popup {
+position: fixed;
+inset: 0;
+display: none;
+justify-content: center;
+align-items: center;
+background: rgba(0,0,0,0.6);
+}
+
+.popup-content {
+padding: 30px;
+color: #5e4b44;
+}
+
+/* MUSIC */
+.music-btn {
+position: fixed;
+bottom: 20px;
+right: 20px;
+background: #e8b4b8;
+border: none;
+padding: 15px;
+border-radius: 50%;
+cursor: pointer;
+}
+
+/* FINAL */
+.final-section {
+height: 60vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.love-text {
+font-family: 'Playfair Display', serif;
+font-size: 2.5rem;
+animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+from { opacity: 0.6; }
+to { opacity: 1; }
+}
+
+/* FLOATING HEARTS */
+.hearts-container {
+position: fixed;
+inset: 0;
+pointer-events: none;
+overflow: hidden;
+}

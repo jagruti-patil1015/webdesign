@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love ❤️</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Sacramento&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Page Loader -->
+<div class="page-loader"></div>
+
+<!-- Floating Hearts -->
+<div class="hearts-container"></div>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content glass">
+        <h1>Happy Birthday My Love ❤️</h1>
+        <p>You are my always and forever.</p>
+        <button id="openBtn">Open My Heart</button>
+    </div>
+</section>
+
+<!-- POSTCARD -->
+<section class="postcard-section" id="postcardSection">
+    <div class="postcard">
+        <div class="card-inner" id="cardInner">
+
+            <div class="card-front">
+                <img src="images/postcard-front.jpg">
+                <h2>To My Favorite Person</h2>
+                <p>You make everything brighter.</p>
+            </div>
+
+            <div class="card-back">
+                <h2>My Birthday Letter 💌</h2>
+                <p>
+                    On your birthday, I just want you to know how deeply loved you are.
+                    You are my calm in chaos, my strength in weakness,
+                    and my happiest memory.
+                    Every laugh, every late night talk,
+                    every small moment with you feels special.
+                    I don’t just love you —
+                    I choose you.
+                    Today and always.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- MEMORY -->
+<section class="memory-section">
+<h2>Our Beautiful Memories 📸</h2>
+
+    <div class="gallery">
+
+        <div class="polaroid">
+            <div class="photo">
+                <img src="images/memory1.jpg" alt="Memory 1">
+            </div>
+            <div class="message">Our first photo as crush ☕</div>
+        </div>
+
+        <div class="polaroid">
+            <div class="photo">
+                <img src="images/memory2.jpg" alt="Memory 2">
+            </div>
+            <div class="message">The celebration 🌅</div>
+        </div>
+
+        <div class="polaroid">
+            <div class="photo">
+                <img src="images/memory3.jpg" alt="Memory 3">
+            </div>
+            <div class="message">Your cute smile 😍</div>
+        </div>
+
+        <div class="polaroid">
+            <div class="photo">
+                <img src="images/memory4.jpg" alt="Memory 4">
+            </div>
+            <div class="message">Late night talks 🌙</div>
+        </div>
+
+        <div class="polaroid">
+            <div class="photo">
+                <img src="images/memory5.jpg" alt="Memory 5">
+            </div>
+            <div class="message">Laughing together ❤️</div>
+        </div>
+
+        <div class="polaroid">
+            <div class="photo">
+                <img src="images/memory6.jpg" alt="Memory 6">
+            </div>
+            <div class="message">Holding hands 🤍</div>
+        </div>
+
+        <div class="polaroid">
+            <div class="photo">
+                <img src="images/memory7.jpg" alt="Memory 7">
+            </div>
+            <div class="message">it,s perfect day✈️</div>
+        </div>
+
+        <div class="polaroid">
+            <div class="photo">
+                <img src="images/memory8.jpg" alt="Memory 8">
+            </div>
+            <div class="message">That random selfie 😂</div>
+        </div>
+
+        <div class="polaroid">
+            <div class="photo">
+                <img src="images/memory9.jpg" alt="Memory 9">
+            </div>
+            <div class="message">kisss magic </div>
+        </div>
+
+        <div class="polaroid">
+            <div class="photo">
+                <img src="images/memory10.jpg" alt="Memory 10">
+            </div>
+            <div class="message">Forever us 💞</div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+<div class="popup-content glass">
+<span id="closePopup">&times;</span>
+<p id="popupText"></p>
+</div>
+</div>
+
+<!-- MUSIC -->
+<button class="music-btn" id="musicBtn">🎵</button>
+<audio id="bgMusic" src="music/romantic.mp3" loop></audio>
+
+
+<!-- FINAL -->
+<section class="final-section">
+<h2 class="love-text">I Love You Forever ❤️</h2>
+</section>
+
+<script src="script.js"></script>
+<script>
+const music = document.getElementById("bgMusic");
+
+document.addEventListener("click", function() {
+    music.play();
+}, { once: true });
+</script>
+
+</body>
+</html>
